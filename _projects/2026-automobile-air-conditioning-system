@@ -7,7 +7,7 @@ image: /assets/images/Screenshot 2026-12-07 220110.png
 ---
 
 
-A
+A: R-1234yf operating pressures
 
 1. Evaporator pressure at 5 deg C = 3.73 bar
 
@@ -16,14 +16,105 @@ A
 3. The pressure ratio is 3.49 for R-1234yf, which is less than the pressure ratio of 3.64 for R-134a. 
 
 
-B
+B: Thermodynamic States
 
-1. For R-1234yf at 5 deg C (saturated vapor):
+1. R-1234yf at 5 deg C (saturated vapor):
 h1 = 366.52 kJ/kg
 s1 = 1.5987 kJ/kg
 v1 = 0.0482 m^3/kg
 
-2. For R-1234yf at 50 deg C (saturated liquid): 
+2. R-1234yf at 50 deg C (saturated liquid): 
 h3 = 269.85 kJ/kg
 
-3. 
+3. Quality at evaporator pressure (3.73 bar): x4
+h4 = h3
+269.85 = x4 * hf + (1 - x4) * hg  @3.73 bar
+interpolating between 3.6 and 3.8 bar: 
+hf = (3.73 - 3.6)/0.2 * (207.2563 - 205.0961) + 205.0961
+hf = 206.5 kJ/kg
+hg = (3.73 - 3.6)/0.2 * (366.8846 - 365.8287) + 365.8287
+hg = 366.515 kJ/kg
+x4 = 0.604 
+
+4. Isentropic compressor discharge enthalpy: h2s
+s2s = s1 = 1.5987 kJ/kg 
+p2 = 13.02 bar 
+Refrigerant is inside saturation dome
+1.5987 = x2s * 1.6092 + (1 - x2s) * 1.2309
+x2s = 0.9722
+h2s = 0.9722 * 391.9461 + (1 - 0.9722) * 269.7354
+h2s = 388.57 kJ/kg 
+
+5. Actual discharge enthalpy: h2 
+0.75 = (h2s - h1) / (h2 - h1) 
+0.75 = (388.57 - 366.52) / (h2 - 366.52) 
+h2 = 395.91 kJ/kg 
+
+
+C: R-1234yf system performance
+
+1. Refrigeration effect: qe
+qe = h1 - h4
+qe = 96.67 kJ/kg 
+
+2. Required refrigerant mass flow rate: m'
+Q'e = 6.5 kW
+m' = Q'e / qe 
+m' = 0.0672 kg / s 
+
+3. Compressor power: W'c
+W'c = m' * (h2 - h1) 
+W'c = 0.0672 * (395.91 - 366.52) 
+W'c = 1.975 kW 
+
+4. Cooling CoP: CoPR
+CoPR = Q'e / W'c
+CoPR = 3.291
+
+5. Condenser heat-rejection rate: Q'c
+Q'c = Q'e + W'c
+Q'c = 8.475 kW
+
+6. Compressor inlet volumetric flow rate: V'1
+V'1 = m' * v1
+V'1 = 0.00324 m^3 / s
+
+
+D: Comparison with R-134a 
+
+For R-134a: 
+Evaporator pressure (bar absolute) 3.626
+Condenser pressure (bar absolute) 13.189
+Refrigeration effect (kJ/kg) 129.20
+Refrigerant mass flow rate (kg/s) 0.05031
+Compressor discharge enthalpy (kJ/kg) 286.22
+Compressor power (kW) 1.79
+Cooling COP 3.63
+Condenser heat rejection (kW) 8.29
+Compressor inlet volume flow (m3/h) 10.19
+Compressor pressure ratio 3.64
+
+1. Mass flow rate percent change
+
+
+2. Compressor inlet volumetric flow rate percent change
+
+3. If compressor speed and volumetric efficiency remain unchanged, what change in
+compressor displacement would be required to maintain the same cooling capacity?
+
+4. How does compressor power change?
+
+5. How does the cooling COP change?
+
+6. How does the condenser heat-rejection requirement change?
+
+7. Which operating pressures change, and by how much?
+
+8. Based on your calculations, explain why changing refrigerant may require changes to
+the compressor and expansion valve even when the cooling capacity and evaporator
+temperature are unchanged. 
+
+
+
+
+
