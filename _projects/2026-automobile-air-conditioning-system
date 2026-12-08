@@ -1,41 +1,40 @@
 ---
 layout: project
-title: Automobile Air Conditioning System
+title: Designing an Automobile Air Conditioning System
 description: R-134a Baseline and Conversion to R-1234yf
-technologies: [N/A]
 image: /assets/images/Screenshot 2026-12-07 220110.png
 ---
-
-
-A: R-1234yf operating pressures
-
-1. Evaporator pressure at 5 deg C = 3.73 bar
-
-2. The condensor pressure at 50 deg C = 13.02 bar 
-
-3. The pressure ratio is 3.49 for R-1234yf, which is less than the pressure ratio of 3.64 for R-134a. 
-
-
-B: Thermodynamic States
-
-1. R-1234yf at 5 deg C (saturated vapor):
-h1 = 366.52 kJ/kg
-s1 = 1.5987 kJ/kg
-v1 = 0.0482 m^3/kg
-
-2. R-1234yf at 50 deg C (saturated liquid): 
-h3 = 269.85 kJ/kg
-
-3. Quality at evaporator pressure (3.73 bar): x4
-h4 = h3
-269.85 = x4 * hf + (1 - x4) * hg  @3.73 bar
-interpolating between 3.6 and 3.8 bar: 
-hf = (3.73 - 3.6)/0.2 * (207.2563 - 205.0961) + 205.0961
-hf = 206.5 kJ/kg
-hg = (3.73 - 3.6)/0.2 * (366.8846 - 365.8287) + 365.8287
-hg = 366.515 kJ/kg
-x4 = 0.604 
-
+\
+\
+A: R-1234yf operating pressures \
+\
+1. Evaporator pressure at 5 deg C = 3.73 bar \
+\
+2. The condensor pressure at 50 deg C = 13.02 bar \
+\
+3. The pressure ratio is 3.49 for R-1234yf, which is less than the pressure ratio of 3.64 for R-134a. \
+\
+\
+B: Thermodynamic States \
+\
+1. R-1234yf at 5 deg C (saturated vapor): \
+h1 = 366.52 kJ/kg \
+s1 = 1.5987 kJ/kg \
+v1 = 0.0482 m^3/kg \
+\
+2. R-1234yf at 50 deg C (saturated liquid): \
+h3 = 269.85 kJ/kg \
+\
+3. Quality at evaporator pressure (3.73 bar): x4 \
+h4 = h3 \
+269.85 = x4 * hf + (1 - x4) * hg  @3.73 bar \
+interpolating between 3.6 and 3.8 bar: \
+hf = (3.73 - 3.6)/0.2 * (207.2563 - 205.0961) + 205.0961 \
+hf = 206.5 kJ/kg \
+hg = (3.73 - 3.6)/0.2 * (366.8846 - 365.8287) + 365.8287 \
+hg = 366.515 kJ/kg \
+x4 = 0.604  \
+\
 4. Isentropic compressor discharge enthalpy: h2s
 s2s = s1 = 1.5987 kJ/kg 
 p2 = 13.02 bar 
@@ -78,6 +77,7 @@ Q'c = 8.475 kW
 6. Compressor inlet volumetric flow rate: V'1
 V'1 = m' * v1
 V'1 = 0.00324 m^3 / s
+V'1 = 11.664 m^3 / h
 
 
 D: Comparison with R-134a 
@@ -95,24 +95,23 @@ Compressor inlet volume flow (m3/h) 10.19
 Compressor pressure ratio 3.64
 
 1. Mass flow rate percent change
-
+(0.0672 - 0.05031) / 0.05031 = 33.5% increase 
 
 2. Compressor inlet volumetric flow rate percent change
+(11.664 - 10.19) / 10.19 = 14.5% increase 
 
 3. If compressor speed and volumetric efficiency remain unchanged, what change in
 compressor displacement would be required to maintain the same cooling capacity?
 
-4. How does compressor power change?
+4. Compressor power increases moving from the R-134a system to the R-1234yf system 
 
-5. How does the cooling COP change?
+5. Coefficient of performance decreases
 
-6. How does the condenser heat-rejection requirement change?
+6. The condensor rejects more heat 
 
-7. Which operating pressures change, and by how much?
+7. The evaporator pressure increases slightly, and the condensor pressure decreases slightly
 
-8. Based on your calculations, explain why changing refrigerant may require changes to
-the compressor and expansion valve even when the cooling capacity and evaporator
-temperature are unchanged. 
+8. Changing refrigerants may require changes to the compressor and condensor valves because the mass flow rate and pressures of the refrigerant as it moves through the system change, even though the overall cooling capacity may stay the same. 
 
 
 
