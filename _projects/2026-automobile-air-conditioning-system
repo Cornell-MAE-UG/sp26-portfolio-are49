@@ -5,8 +5,9 @@ description: R-134a Baseline and Conversion to R-1234yf
 image: /assets/images/Screenshot 2026-12-07 220110.png
 ---
 <br>
+***R-134a Baseline and Conversion to R-1234yf***
 <br>
-A: R-1234yf operating pressures <br>
+**A: R-1234yf operating pressures** <br>
 <br>
 1. Evaporator pressure at 5 deg C = 3.73 bar <br>
 <br>
@@ -15,7 +16,7 @@ A: R-1234yf operating pressures <br>
 3. The pressure ratio is 3.49 for R-1234yf, which is less than the pressure ratio of 3.64 for R-134a. <br>
 <br>
 <br>
-B: Thermodynamic States <br>
+**B: Thermodynamic States** <br>
 <br>
 1. R-1234yf at 5 deg C (saturated vapor): <br>
 h1 = 366.52 kJ/kg <br>
@@ -50,7 +51,7 @@ h2s = 388.57 kJ/kg <br>
 h2 = 395.91 kJ/kg <br>
 <br>
 <br>
-C: R-1234yf system performance <br>
+**C: R-1234yf system performance** <br>
 <br>
 1. Refrigeration effect: qe <br>
 qe = h1 - h4 <br>
@@ -80,7 +81,7 @@ V'1 = 0.00324 m^3 / s <br>
 V'1 = 11.664 m^3 / h <br>
 <br>
 <br>
-D: Comparison with R-134a <br>
+**D: Comparison with R-134a** <br>
 <br>
 For R-134a: <br>
 Evaporator pressure (bar absolute) 3.626 <br> 
