@@ -3,7 +3,14 @@ layout: project
 title: Automobile Air Conditioning System
 description: R-134a Baseline and Conversion to R-1234yf
 technologies: [N/A]
-image: /assets/images/nutcracker.png
+image: /assets/images/Screenshot 2026-12-07 220110.png
 ---
 
-1. Find: 
+A
+1. Evaporator pressure at 5 deg C = 3.73 bar
+2. The condensor pressure at 50 deg C = 13.02 bar 
+3. The pressure ratio is 3.49 for R-1234yf, which is less than the pressure ratio of 3.64 for R-134a. 
+
+B
+1. For R-1234yf vapor at 5 deg C (saturated vapor): 
+h1 = 
